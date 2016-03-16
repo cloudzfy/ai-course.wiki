@@ -1,0 +1,5 @@
+* [Home](https://github.com/cloudzfy/ai-course/wiki)
+  * [Uninformed Search](https://github.com/cloudzfy/ai-course/wiki/Homework-%231:-Uninformed-Search)
+  * [Adversarial Search](https://github.com/cloudzfy/ai-course/wiki/Homework-%232:-Adversarial-Search)
+  * [Reversi Competition](https://github.com/cloudzfy/ai-course/wiki/Homework-%232:-Reversi-Competition)
+  * [Logic Inference](https://github.com/cloudzfy/ai-course/wiki/Homework-%233:-Logic-Inference)
